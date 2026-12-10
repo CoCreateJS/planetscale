@@ -1,3 +1,10 @@
+## [3.0.1](https://github.com/CoCreateJS/planetscale/compare/v3.0.0...v3.0.1) (2026-12-10)
+
+
+### Bug Fixes
+
+* update dependencies and release automation ([55ef9ea](https://github.com/CoCreateJS/planetscale/commit/55ef9ea271e8075e08d0aa5c88998f6086ac0717))
+
 # [3.0.0](https://github.com/CoCreateJS/planetscale/compare/v2.0.2...v3.0.0) (2026-12-04)
 
 
