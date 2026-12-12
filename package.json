@@ -49,10 +49,10 @@
     "./dist": "./dist/planetscale.js"
   },
   "devDependencies": {
-    "@cocreate/webpack": "^3.0.1"
+    "@cocreate/webpack": "^3.0.2"
   },
   "dependencies": {
-    "@cocreate/mysql": "^3.0.1",
-    "@cocreate/utils": "^3.1.0"
+    "@cocreate/mysql": "^3.0.2",
+    "@cocreate/utils": "^3.1.1"
   }
 }
